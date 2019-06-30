@@ -1,0 +1,1 @@
+* [Viewing Markdown Content in VS Code](https://code.visualstudio.com/docs/languages/markdown)
