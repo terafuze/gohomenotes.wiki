@@ -1,10 +1,14 @@
-[TOC]
+
 
 # Angular Fundamentals
 
 ## Angular Learning Resources
 
-* Angular 5 The Complete Guide by Maximillian Schwartzmuller, Safari Online Books
+* Angular 8 The Complete Guide by Maximillian Schwartzmuller, Udemy.com
+
+## Data Binding
+
+See: https://angular.io/guide/user-input
 
 ## Angular FAQs
 
