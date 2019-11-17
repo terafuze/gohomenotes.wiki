@@ -2,7 +2,7 @@
 
 Learn the following topics...
 
-* Learn [How to Edit Wiki Pages](HowToEditBitBucketWikiPages)
+* Learn [How to Edit Wiki Pages](HowToEditWikiPages)
 * See [Scrum Process Fundamentals](ScrumProcessFundamentals)
 * See [Angular Fundamentals](AngularFundamentals)
 * See [Spring Framework Fundamentals](SpringFrameworkFundamentals)
